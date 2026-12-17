@@ -1,0 +1,11 @@
+<igx-grid [data]="data()" primaryKey="ProductID" width="500px" height="500px" [autoGenerate]="false">
+  <igx-column field="ProductID" header="Product ID" [sortable]="true"></igx-column>
+  <igx-column
+    field="ReorderLevel"
+    header="ReorderLevel"
+    dataType="number"
+    [sortable]="true"
+    [sortStrategy]="customSortStrategy"
+  ></igx-column>
+  <igx-column field="ProductName" header="ProductName" dataType="string" [sortable]="true"></igx-column>
+</igx-grid>
